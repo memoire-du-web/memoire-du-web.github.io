@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"></head><body style="margin:0"><style>#mdw{position:sticky;top:0;z-index:99999;background:#222;color:#ddd;font:13px Helvetica,Arial,sans-serif;padding:7px 14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}#mdw b{color:#fff;font-family:Georgia,serif}#mdw a{color:#8ec1f0}#mdw .t{background:#428bca;color:#fff;padding:1px 8px;border-radius:2px;font-family:Menlo,monospace}</style><div id="mdw"><b>Mémoire du web</b><span>sahel-agro-logistique.github.io/robots.txt</span><span class="t">20261205101240</span><span>05.12.2026 10:12:40 UTC</span><a href="/web/20270626201550/sahel-agro-logistique.github.io/robots.txt">26.06.2027 →</a><a href="/calendrier/sahel-agro-logistique.github.io/robots.txt">toutes les captures (3)</a><a href="/details/20261205101240/sahel-agro-logistique.github.io/robots.txt">détails de la capture</a></div><pre style="padding:16px">User-agent: *
+Disallow: /espace-partenaires/
+Disallow: /archives-vols/
+
+# старые выгрузки не индексировать
+User-agent: Yandex
+Disallow: /espace-partenaires/
+Disallow: /archives-vols/
+Clean-param: utm_source&amp;utm_medium&amp;utm_campaign
+</pre></body></html>
